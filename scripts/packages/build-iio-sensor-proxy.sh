@@ -32,7 +32,7 @@ mkdir -p "$WORK" "$BUILD/DEBIAN"
 echo "[build-iio] 下载 iio-sensor-proxy ${VER}"
 wget -q "https://gitlab.freedesktop.org/hadess/iio-sensor-proxy/-/archive/${VER}/iio-sensor-proxy-${VER}.tar.gz" \
      -O "$WORK/src.tar.gz"
-tar -xzf "$WORK/src.tar.gz" -C "$WORK"
+tar -xf "$WORK/src.tar.gz" -C "$WORK"
 
 if ! command -v meson >/dev/null 2>&1; then
   pip3 install --user --upgrade meson
